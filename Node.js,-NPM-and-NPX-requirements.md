@@ -1,6 +1,6 @@
 ## Global recommendations
 
-To use the Coveo CLI for UI purposes, we recommend using [`nvm`](https://github.com/nvm-sh/) with an LTS (Long Term Support) version of Node.js (see [Releases|Node.js](https://nodejs.org/en/about/releases/)).
+To use the Coveo CLI for UI purposes, we recommend using [`nvm`](https://github.com/nvm-sh/) with an LTS (Long Term Support) version of Node.js (see [Node Releases](https://nodejs.org/en/about/releases/)).
 > Note: The Coveo CLI will not 'switch' the Node version you're using and the requirements listed below still stand when using nvm. In other words, you need to ensure that you use a Node version that meets the following requirements _before_ running Coveo CLI commands.
 
 ## Commands requirements

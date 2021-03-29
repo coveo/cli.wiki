@@ -1,4 +1,4 @@
-# Node.js, NPM and NPX requirements.
+# Node.js, NPM and NPX requirements
 
 ## Global recommendations
 

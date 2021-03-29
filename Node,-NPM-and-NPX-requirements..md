@@ -12,7 +12,7 @@ Some commands require the installation of some development tools. You can refer 
 |---------|------|-----|-----|
 | `ui:create:react` | ✔️ (v.10.16.0 at least) | ❌ | ✔️  |
 | `ui:create:vue` | ✔️ (v.12.21.0 at least) | ❌ | ❌ |
-| `ui:create:angular` | ✔️ (v.12.21.0 at least) | ✔️ <sup>1</sup> | ❌  |
+| `ui:create:angular` | ✔️ (v.12.21.0 at least) | ✔️ | ❌  |
 
 > Notes: npx and npm are typically already installed if you have a recent version of Node.js installed.
 

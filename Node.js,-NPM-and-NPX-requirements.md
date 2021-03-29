@@ -1,5 +1,3 @@
-# Node.js, NPM and NPX requirements
-
 ## Global recommendations
 
 If you are using the Coveo CLI for UI purposes, we recommend using `nvm` (see [here](#About-NVM) for more info) with the LTS (Long Term Support) version of [Node.js](https://nodejs.org/en/)

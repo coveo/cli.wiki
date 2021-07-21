@@ -66,13 +66,13 @@ Some attributes are not mandatory, but recommended:
 }
 ```
 
-* `data` is a string containing the searchable text for this document.
+* `data` is a string containing the searchable text for this document (see [Pushing Item Data](https://docs.coveo.com/en/73)).
 * `clickableUri` is a string that can be used to set a URL that end users can use to reach the document. Can be omitted if the `documentId` already contains a valid clickable URL.
-* `date` is a string that can be used to set the date of the document. If omitted, the Push API uses the current date.
+* `date` is a string that can be used to set the date of the document. If omitted, the Push API uses the current date (see [Automatically Included Standard Metadata](https://docs.coveo.com/en/155/#automatically-included-standard-metadata)).
 
 # Metadata
 
-Any other metadata that you would like to push can be set as key-value pairs in the JSON document:
+Any [other metadata](https://docs.coveo.com/en/162) that you would like to push can be set as key-value pairs in the JSON document:
 ```json
 {
    "documentId": "https://themoviedb.org/movie/268",

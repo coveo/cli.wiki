@@ -45,7 +45,7 @@ You can push [secured content](https://docs.coveo.com/en/70) using this format:
 
 * `permissions` needs to be an object with : 
     * `allowAnonymous` needs to be a boolean.
-    * `allowedPermissions` needs to be an array with:
+    * `allowedPermissions` and `deniedPermissions` needs to be an array with:
         * `identity` needs to be a non empty string.
         * `identityType` needs to be one of : `'UNKNOWN' or 'USER' or 'GROUP' or 'VIRTUAL_GROUP'`
         * `securityProvider` needs to be a non empty string.

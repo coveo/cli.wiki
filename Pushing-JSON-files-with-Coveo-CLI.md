@@ -1,22 +1,23 @@
-Coveo CLI exposes various commands that allows to push correctly formatted JSON documents to Coveo Cloud PushAPI.
+The Coveo CLI exposes various commands that allow to push correctly formatted JSON documents to the [Coveo Cloud Push API](https://docs.coveo.com/en/68).
 
-# Minimal document content
+# Minimal Document Content
 
-In it's most basic format, for a document to be considered valid by Coveo Cloud PushAPI, it needs to minimally contains a title and an URI
+For a document to be considered valid by the Coveo Cloud Push API, it needs to minimally contain a title and a URI:
 
 ```json
 {
-   "documentId": "https://themoviedb.org/movie/268",
-   "title": "Batman"
+   "title": "Batman",
+   "documentId": "https://themoviedb.org/movie/268"
 }
 ```
 
-* `title` needs to be a non empty string.
-* `documentId` needs to be a non empty valid URL.
+Where:
+* `title` is a non empty string.
+* `documentId` is a non empty valid URI.
 
-# Secured content
+# Secured Content
 
-You can push [secured content](https://docs.coveo.com/en/70) using this format: 
+You can push [secured content](https://docs.coveo.com/en/70) in the following format: 
 
 ```json
 {
@@ -43,16 +44,17 @@ You can push [secured content](https://docs.coveo.com/en/70) using this format:
 
 ```
 
-* `permissions` needs to be an object with : 
-    * `allowAnonymous` needs to be a boolean.
-    * `allowedPermissions` and `deniedPermissions` needs to be an array with:
-        * `identity` needs to be a non empty string.
-        * `identityType` needs to be one of : `'UNKNOWN' or 'USER' or 'GROUP' or 'VIRTUAL_GROUP'`
-        * `securityProvider` needs to be a non empty string.
+Where the parameter structure is as follows:
+* `permissions` is an object.
+    * `allowAnonymous` is a boolean.
+    * `allowedPermissions` and `deniedPermissions` are arrays.
+        * `identity` is a non empty string.
+        * `identityType` is one of the following strings: `'UNKNOWN' or 'USER' or 'GROUP' or 'VIRTUAL_GROUP'`.
+        * `securityProvider` is a non empty string.
 
-# Additional important content
+# Additional Important Content
 
-Some attribute are not mandatory, but recommended:
+Some attributes are not mandatory, but recommended:
 
 ```json
 {
@@ -64,13 +66,13 @@ Some attribute are not mandatory, but recommended:
 }
 ```
 
-* `data` is a string that contains the searchable text for this document.
-* `clickableUri` can be used to set an URL that end user can use to reach the document. Can be omitted if the documentId already contains a valid clickable URL.
-* `date` can be used to set the date of the document. If omitted, the current date will be used.
+* `data` is a string containing the searchable text for this document.
+* `clickableUri` is a string that can be used to set a URL that end users can use to reach the document. Can be omitted if the `documentId` already contains a valid clickable URL.
+* `date` is a string that can be used to set the date of the document. If omitted, the Push API uses the current date.
 
 # Metadata
 
-Any other metadata that you would like to push can be set as key and values on the JSON document:
+Any other metadata that you would like to push can be set as key-value pairs in the JSON document:
 ```json
 {
    "documentId": "https://themoviedb.org/movie/268",
@@ -78,15 +80,15 @@ Any other metadata that you would like to push can be set as key and values on t
    "poster": "https://www.themoviedb.org/t/p/w1280/tDexQyu6FWltcd0VhEDK7uib42f.jpg",
    "tagline": "Have you ever danced with the devil in the pale moonlight?",
    "summary": "The Dark Knight of Gotham City begins his war on crime with his first major enemy being the clownishly homicidal Joker, who has seized control of Gotham's underworld.",
-   "actors": ["Jack Nicholson", "Michael Keaton", "Kim Basinger"],
+   "actors": ["Jack Nicholson", "Michael Keaton", "Kim Basinger"]
 }
 ```
 
-# Multiple documents in the same file
+# Multiple Documents in the Same File
 
 A file can contain either one or multiple documents.
 
-## Single document
+## Single Document
 ```json
 {
    "documentId": "https://themoviedb.org/movie/268",
@@ -94,8 +96,8 @@ A file can contain either one or multiple documents.
 }
 ```
 
-## Multiple documents
-```
+## Multiple Documents
+```json
 [
   {
     "documentId": "https://www.themoviedb.org/movie/268",

@@ -1,4 +1,4 @@
-The Coveo CLI exposes various commands that allow to push correctly formatted JSON documents to the [Coveo Cloud Push API](https://docs.coveo.com/en/68).
+The Coveo CLI exposes various commands that allow you to push correctly formatted JSON documents to the [Coveo Cloud Push API](https://docs.coveo.com/en/68).
 
 # Minimal Document Content
 

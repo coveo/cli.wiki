@@ -9,8 +9,8 @@ The following table describes the software requirements needed to execute certai
 
 | Command | Node.js | npm | npx |
 |---------|------|-----|-----|
-| `ui:create:react` | ✔️ (v.10.16.0 or higher) | ❌ | ✔️  |
-| `ui:create:vue` | ✔️ (v.12.21.0 or higher) | ❌ | ❌ |
+| `ui:create:react` | ✔️ (v.10.16.0 or higher) | ✔️ | ✔️  |
+| `ui:create:vue` | ✔️ (v.12.21.0 or higher) | ✔️ | ✔️ |
 | `ui:create:angular` | ✔️ (v.12.21.0 or higher) | ✔️ | ❌  |
 
 > Notes: npx and npm are typically automatically installed with recent versions of Node.js.

@@ -13,4 +13,4 @@ The Coveo CLI uses the following environment variables as config for proxy and f
 
 ***
 
-1: See https://nodejs.org/api/cli.html#cli_node_extra_ca_certs_file
+1: See https://nodejs.org/api/cli.html#node_extra_ca_certsfile

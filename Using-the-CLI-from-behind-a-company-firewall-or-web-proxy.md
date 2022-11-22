@@ -9,7 +9,7 @@ To use the Coveo CLI with a proxy or firewall, it must not block the following d
 
 The Coveo CLI uses the following environment variables as config for proxy and firewall:
 - `HTTPS_PROXY`: must be set to the domain or IP address of your proxy server
-- `NODE_EXTRA_CA`: if your proxy requires an extra certificate authority. Should be an absolute path pointing on your certificate file <sup>1</sup>
+- `NODE_EXTRA_CA_CERTS`: if your proxy requires an extra certificate authority. Should be an absolute path pointing on your certificate file <sup>1</sup>
 
 ***
 
